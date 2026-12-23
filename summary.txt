@@ -1,0 +1,23 @@
+=== Sales Summary (sample data) ===
+Clean records analyzed: 38
+Rows skipped (missing/invalid values): 4
+Total revenue: $2,103.76
+Average order revenue: $55.36
+Median order revenue: $54.48
+Largest single order: $89.97
+
+Revenue by category:
+  Fitness: $795.00 (12 orders, 44 items)
+  Electronics: $680.25 (12 orders, 34 items)
+  Home Office: $464.73 (7 orders, 15 items)
+  Stationery: $163.78 (7 orders, 22 items)
+
+Revenue by month:
+  2026-01: $772.99 (14 orders)
+  2026-02: $693.75 (13 orders)
+  2026-03: $637.02 (11 orders)
+
+Top products by revenue:
+  1. Office Chair Cushion: $359.88
+  2. Water Bottle: $319.00
+  3. Resistance Bands: $300.00
