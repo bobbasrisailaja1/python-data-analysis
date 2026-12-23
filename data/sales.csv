@@ -1,0 +1,43 @@
+date,product,category,quantity,unit_price
+2026-01-01,Laptop Stand,Electronics,1,39.99
+2026-02-04,Wireless Mouse,Electronics,3,24.50
+2026-03-07,USB-C Cable,Electronics,5,12.99
+2026-01-10,Notebook Pack,Stationery,2,9.99
+2026-02-13,Ballpoint Pens,Stationery,4,6.49
+2026-03-16,Desk Lamp,Home Office,1,
+2026-01-19,Office Chair Cushion,Home Office,3,29.99
+2026-02-22,Water Bottle,Fitness,5,15.95
+2026-03-25,Yoga Mat,Fitness,2,22.00
+2026-01-01,Resistance Bands,Fitness,4,18.75
+2026-02-04,Laptop Stand,Electronics,1,39.99
+2026-03-07,Wireless Mouse,Electronics,,24.50
+2026-01-10,USB-C Cable,Electronics,5,12.99
+2026-02-13,Notebook Pack,Stationery,2,9.99
+2026-03-16,Ballpoint Pens,Stationery,4,6.49
+2026-01-19,Desk Lamp,Home Office,1,34.95
+2026-02-22,Office Chair Cushion,Home Office,3,29.99
+2026-03-25,Water Bottle,Fitness,5,15.95
+2026-01-01,Yoga Mat,Fitness,2,22.00
+2026-02-04,Resistance Bands,Fitness,4,18.75
+2026-03-07,Laptop Stand,Electronics,1,39.99
+2026-01-10,Wireless Mouse,Electronics,3,24.50
+2026-02-13,USB-C Cable,Electronics,5,12.99
+2026-03-16,Notebook Pack,Stationery,2,
+2026-01-19,Ballpoint Pens,Stationery,4,6.49
+2026-02-22,Desk Lamp,Home Office,1,34.95
+2026-03-25,Office Chair Cushion,Home Office,3,29.99
+2026-01-01,Water Bottle,Fitness,5,15.95
+2026-02-04,Yoga Mat,Fitness,2,22.00
+2026-03-07,Resistance Bands,Fitness,4,18.75
+2026-01-10,Laptop Stand,Electronics,1,39.99
+2026-02-13,Wireless Mouse,,3,24.50
+2026-03-16,USB-C Cable,Electronics,5,12.99
+2026-01-19,Notebook Pack,Stationery,2,9.99
+2026-02-22,Ballpoint Pens,Stationery,4,6.49
+2026-03-25,Desk Lamp,Home Office,1,34.95
+2026-01-01,Office Chair Cushion,Home Office,3,29.99
+2026-02-04,Water Bottle,Fitness,5,15.95
+2026-03-07,Yoga Mat,Fitness,2,22.00
+2026-01-10,Resistance Bands,Fitness,4,18.75
+2026-02-13,Laptop Stand,Electronics,1,39.99
+2026-03-16,Wireless Mouse,Electronics,3,24.50
